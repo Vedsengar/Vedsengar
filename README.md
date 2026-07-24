@@ -14,47 +14,84 @@ Building projects and learning in public.
 
 ## 🚀 About Me
 
-- 💻 Learning C++ & Data Structures
-- 🔧 Exploring Git & GitHub
-- 📚 Building projects consistently
-- 🎯 Goal: Become a strong software engineer
+- 💻 Exploring Computer Science one concept at a time.
+- 📚 Currently learning C++, DSA and Object-Oriented Programming.
+- 🔨 Building projects to strengthen fundamentals.
+- 🌱 Always learning something new.
 
 ---
 
 ## 🛠 Tech Stack
 
-<p>
-  <img src="https://skillicons.dev/icons?i=cpp,git,github,vscode" />
+<p align="left">
+<img src="https://skillicons.dev/icons?i=cpp,git,github,vscode" />
 </p>
 
 ---
 
-## 🎯 Current Focus
+## 📖 Currently Learning
 
-- C++ Fundamentals
-- Object-Oriented Programming
-- Data Structures & Algorithms
-- Problem Solving
+- C++
+- Data Structures
+- Algorithms
+- OOP
+- Git & GitHub
 
 ---
 
-> *Consistency beats intensity.*## Hi there 👋
+## 🎯 2026 Goals
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=VedantSengar)
+- Complete Striver's A2Z DSA Sheet
+- Solve 300+ DSA Problems
+- Build 10+ Projects
+- Make my first Open Source Contribution
 
+---
 
+## 📌 Featured Repositories
 
-<!--
-**Vedsengar/Vedsengar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🚀 Cpp-Learning
+- 📚 DSA-Practice
+- 💡 Mini-Projects
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m curtly working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📈 GitHub Stats
+
+<p align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=VedantSengar&show_icons=true&theme=tokyonight"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VedantSengar&layout=compact&theme=tokyonight"/>
+
+</p>
+
+---
+
+## 🔥 Streak
+
+<p align="center">
+
+<img src="https://streak-stats.demolab.com?user=VedantSengar&theme=tokyonight"/>
+
+</p>
+
+---
+
+## 🤝 Let's Connect
+
+<p align="left">
+
+<a href="YOUR_LINKEDIN">
+<img src="https://skillicons.dev/icons?i=linkedin"/>
+</a>
+
+<a href="YOUR_X">
+<img src="https://skillicons.dev/icons?i=twitter"/>
+</a>
+
+</p>
+
+---
+
+> *"Stay curious. Stay consistent."*
