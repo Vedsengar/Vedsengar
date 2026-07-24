@@ -70,9 +70,15 @@ Building projects and learning in public.
 
 ## 🔥 Streak
 
+
+
 <p align="center">
 
+
+
 <img src="https://streak-stats.demolab.com?user=VedantSengar&theme=tokyonight"/>
+
+
 
 </p>
 
@@ -80,10 +86,16 @@ Building projects and learning in public.
 
 ## 🤝 Let's Connect
 
+
+
 <p align="left">
 
+
+
 <a href="YOUR_LINKEDIN">
-<img src="https://skillicons.dev/icons?i=linkedin"/>
+
+  
+  <img src="https://skillicons.dev/icons?i=linkedin"/>
 </a>
 
 <a href="YOUR_X">
