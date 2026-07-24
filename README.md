@@ -8,102 +8,84 @@
 
 Building projects and learning in public.
 
+<p>
+  <img src="https://skillicons.dev/icons?i=cpp,git,github,vscode" />
+</p>
+
 </div>
 
 ---
 
 ## 🚀 About Me
 
-- 💻 Exploring Computer Science one concept at a time.
-- 📚 Currently learning C++, DSA and Object-Oriented Programming.
-- 🔨 Building projects to strengthen fundamentals.
-- 🌱 Always learning something new.
-
----
-
-## 🛠 Tech Stack
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=cpp,git,github,vscode" />
-</p>
+- 💻 Currently learning **C++**, **Data Structures & Algorithms**, and **Object-Oriented Programming**
+- 🔨 Building projects to strengthen my programming fundamentals
+- 🌱 Exploring **Git**, **GitHub**, and **Open Source**
+- 📚 Learning something new every day through consistent practice
 
 ---
 
 ## 📖 Currently Learning
 
 - C++
-- Data Structures
-- Algorithms
-- OOP
+- Data Structures & Algorithms
+- Object-Oriented Programming
 - Git & GitHub
 
 ---
 
-## 🎯 2026 Goals
+## 🎯 Current Goals
 
 - Complete Striver's A2Z DSA Sheet
-- Solve 300+ DSA Problems
-- Build 10+ Projects
-- Make my first Open Source Contribution
+- Build strong problem-solving skills
+- Develop meaningful C++ projects
+- Make my first Open Source contribution
+- Stay consistent every day
 
 ---
 
-## 📌 Featured Repositories
+## 📂 Featured Repositories
 
-- 🚀 Cpp-Learning
-- 📚 DSA-Practice
-- 💡 Mini-Projects
+### 🚀 Cpp-Learning
+Learning C++ from fundamentals to advanced concepts with notes and practice.
+
+### 📚 DSA-Practice
+My solutions, approaches, and learnings while solving DSA problems.
+
+### 💡 Mini-Projects
+Small projects built while learning programming and applying concepts.
 
 ---
 
 ## 📈 GitHub Stats
 
 <p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=VedantSengar&show_icons=true&theme=tokyonight"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VedantSengar&layout=compact&theme=tokyonight"/>
-
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=github_dark&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=github_dark&hide_border=true" />
 </p>
-
----
-
-## 🔥 Streak
-
-
 
 <p align="center">
-
-
-
-<img src="https://streak-stats.demolab.com?user=VedantSengar&theme=tokyonight"/>
-
-
-
+  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=github-dark&hide_border=true" />
 </p>
 
 ---
 
-## 🤝 Let's Connect
-
-
+## 🤝 Connect With Me
 
 <p align="left">
-
-
-
-<a href="YOUR_LINKEDIN">
-
-  
-  <img src="https://skillicons.dev/icons?i=linkedin"/>
+<a href="YOUR_LINKEDIN_URL">
+<img src="https://skillicons.dev/icons?i=linkedin" />
 </a>
 
-<a href="YOUR_X">
-<img src="https://skillicons.dev/icons?i=twitter"/>
+<a href="YOUR_X_URL">
+<img src="https://skillicons.dev/icons?i=twitter" />
 </a>
-
 </p>
 
 ---
 
-> *"Stay curious. Stay consistent."*
+<div align="center">
+
+### ⭐ *"Learn deeply. Build consistently. Share openly."*
+
+</div>
