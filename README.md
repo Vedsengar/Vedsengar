@@ -71,21 +71,23 @@ Currently learning, solving problems, and building projects while documenting my
 
 ---
 
-### 🚀 Featured Repositories
-
-| Repository | Description |
-|---|---|
-| [Cpp-Learning](https://github.com/Vedsengar/Cpp-Learning) | C++ fundamentals, concepts and practice |
-| [DSA-Practice](https://github.com/Vedsengar/DSA-Practice) | DSA solutions and problem-solving journey |
-| [Mini-Projects](https://github.com/Vedsengar/Mini-Projects) | Small projects built while learning |
-
----
-
-### 📊 GitHub Stats
+### 📊 GitHub Analytics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Vedsengar&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vedsengar&layout=compact&theme=tokyonight&hide_border=true" />
+  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=Vedsengar&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&rank_icon=github" />
+  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Vedsengar&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" />
+</p>
+
+<p align="center">
+  <img width="70%" src="https://streak-stats.demolab.com?user=Vedsengar&theme=tokyonight&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" />
+</p>
+
+<p align="center">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Vedsengar&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FFFFFF&area=true&hide_border=true" />
+</p>
+
+<p align="center">
+  <i>Consistency over intensity. One commit at a time. ⚡</i>
 </p>
 
 ---
