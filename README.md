@@ -1,80 +1,79 @@
-<div align="center">
+# Hey, I'm Vedant 👋
 
-# Hi, I'm Ved 👋
+I'm a CS student exploring **Data Structures & Algorithms, Competitive Programming, and Web Development.**
 
-### Computer Science Student
-
-**C++ • DSA • Problem Solving**
-
-Building projects and learning in public.
-
-<p>
-  <img src="https://skillicons.dev/icons?i=cpp,git,github,vscode" />
-</p>
-
-</div>
+Currently learning, solving problems, and building projects while documenting my journey.
 
 ---
 
-## 🚀 About Me
-
-- 💻 Currently learning **C++**, **Data Structures & Algorithms**, and **Object-Oriented Programming**
-- 🔨 Building projects to strengthen my programming fundamentals
-- 🌱 Exploring **Git**, **GitHub**, and **Open Source**
-- 📚 Learning something new every day through consistent practice
-
----
-
-## 📖 Currently Learning
-
-- C++
-- Data Structures & Algorithms
-- Object-Oriented Programming
-- Git & GitHub
-
----
-
-## 🎯 Current Goals
-
-- Complete Striver's A2Z DSA Sheet
-- Build strong problem-solving skills
-- Develop meaningful C++ projects
-- Make my first Open Source contribution
-- Stay consistent every day
-
----
-
-## 📂 Featured Repositories
-
-### 🚀 Cpp-Learning
-Learning C++ from fundamentals to advanced concepts with notes and practice.
-
-### 📚 DSA-Practice
-My solutions, approaches, and learnings while solving DSA problems.
-
-### 💡 Mini-Projects
-Small projects built while learning programming and applying concepts.
-
----
-
-
-
-## 🤝 Connect With Me
+### 🛠️ Tech Stack & Tools
 
 <p align="left">
-<a href="YOUR_LINKEDIN_URL">
-<img src="https://skillicons.dev/icons?i=linkedin" />
-</a>
-
-<a href="YOUR_X_URL">
-<img src="https://skillicons.dev/icons?i=twitter" />
-</a>
+  <img src="https://skillicons.dev/icons?i=cpp,c,git,github,vscode,html,css" />
 </p>
 
 ---
 
-<div align="center">
+### 📚 What I'm Exploring
 
-### ⭐ *"Learn deeply. Build consistently. Share openly."*
+**💻 Programming**
+- C++ & Object-Oriented Programming
+- Data Structures & Algorithms
+- Competitive Programming
 
-</div>
+**🌐 Development**
+- Frontend Development (HTML, CSS)
+- Building and experimenting with web projects
+
+**⚙️ Tools & Collaboration**
+- Git & GitHub
+- Open Source Development
+
+---
+
+### 🎯 Goals & Milestones
+
+- Strengthen problem-solving and algorithmic thinking
+- Practice DSA consistently
+- Participate in Competitive Programming
+- Build and ship meaningful web projects
+- Contribute to open-source projects
+- Document my progress and keep learning
+
+---
+
+### 🚀 Featured Repositories
+
+| Repository | Description |
+|---|---|
+| [Cpp-Learning](https://github.com/Vedsengar/Cpp-Learning) | C++ fundamentals, concepts and practice |
+| [DSA-Practice](https://github.com/Vedsengar/DSA-Practice) | DSA solutions and problem-solving journey |
+| [Mini-Projects](https://github.com/Vedsengar/Mini-Projects) | Small projects built while learning |
+
+---
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Vedsengar&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vedsengar&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+### 🤝 Connect With Me
+
+<p align="left">
+  <a href="YOUR_LINKEDIN_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:YOUR_EMAIL">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>⭐ Learn deeply. Build consistently. Share openly.</i>
+</p>
