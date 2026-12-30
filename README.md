@@ -9,40 +9,50 @@ Currently learning, solving problems, and building projects while documenting my
 ### 🛠️ Tech Stack & Tools
 
 <p align="left">
-  <table>
-    <tr align="center">
-      <td width="100">
-        <img src="https://skillicons.dev/icons?i=cpp" width="45" /><br/>
-        <b>C++</b>
-      </td>
-      <td width="100">
-        <img src="https://skillicons.dev/icons?i=c" width="45" /><br/>
-        <b>C</b>
-      </td>
-      <td width="100">
-        <img src="https://skillicons.dev/icons?i=git" width="45" /><br/>
-        <b>Git</b>
-      </td>
-      <td width="100">
-        <img src="https://skillicons.dev/icons?i=github" width="45" /><br/>
-        <b>GitHub</b>
-      </td>
-      <td width="100">
-        <img src="https://skillicons.dev/icons?i=vscode" width="45" /><br/>
-        <b>VS Code</b>
-      </td>
-      <td width="100">
-        <img src="https://skillicons.dev/icons?i=html" width="45" /><br/>
-        <b>HTML</b>
-      </td>
-      <td width="100">
-        <img src="https://skillicons.dev/icons?i=css" width="45" /><br/>
-        <b>CSS</b>
-      </td>
-    </tr>
-  </table>
+  <a href="https://isocpp.org/">
+    <img src="https://skillicons.dev/icons?i=cpp" width="55" />
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.c-language.org/">
+    <img src="https://skillicons.dev/icons?i=c" width="55" />
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://git-scm.com/">
+    <img src="https://skillicons.dev/icons?i=git" width="55" />
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/">
+    <img src="https://skillicons.dev/icons?i=github" width="55" />
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://code.visualstudio.com/">
+    <img src="https://skillicons.dev/icons?i=vscode" width="55" />
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML">
+    <img src="https://skillicons.dev/icons?i=html" width="55" />
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS">
+    <img src="https://skillicons.dev/icons?i=css" width="55" />
+  </a>
 </p>
 
+<p align="left">
+  <b>C++</b>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <b>C</b>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <b>Git</b>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <b>GitHub</b>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <b>VS Code</b>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <b>HTML</b>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <b>CSS</b>
+</p>
 ---
 
 ### 📚 What I'm Exploring
