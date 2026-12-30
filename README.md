@@ -9,7 +9,38 @@ Currently learning, solving problems, and building projects while documenting my
 ### 🛠️ Tech Stack & Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=cpp,c,git,github,vscode,html,css" />
+  <table>
+    <tr align="center">
+      <td width="100">
+        <img src="https://skillicons.dev/icons?i=cpp" width="45" /><br/>
+        <b>C++</b>
+      </td>
+      <td width="100">
+        <img src="https://skillicons.dev/icons?i=c" width="45" /><br/>
+        <b>C</b>
+      </td>
+      <td width="100">
+        <img src="https://skillicons.dev/icons?i=git" width="45" /><br/>
+        <b>Git</b>
+      </td>
+      <td width="100">
+        <img src="https://skillicons.dev/icons?i=github" width="45" /><br/>
+        <b>GitHub</b>
+      </td>
+      <td width="100">
+        <img src="https://skillicons.dev/icons?i=vscode" width="45" /><br/>
+        <b>VS Code</b>
+      </td>
+      <td width="100">
+        <img src="https://skillicons.dev/icons?i=html" width="45" /><br/>
+        <b>HTML</b>
+      </td>
+      <td width="100">
+        <img src="https://skillicons.dev/icons?i=css" width="45" /><br/>
+        <b>CSS</b>
+      </td>
+    </tr>
+  </table>
 </p>
 
 ---
@@ -67,6 +98,7 @@ Currently learning, solving problems, and building projects while documenting my
   <a href="YOUR_LINKEDIN_URL">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
+  &nbsp;
   <a href="mailto:YOUR_EMAIL">
     <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
